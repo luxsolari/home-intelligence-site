@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 — Expand the Casa Ejemplo walkthrough
+
+- Replaced the single six-view selector with four task-based chapters, three mobile views, a keyboard-accessible viewer with zoom, demo exercises and setup questions. Files in docs/index.html, script.js, styles.css and assets.
+- Added ten captures from the public Bruno demo and the archived rent projection form. Used fictional examples only, without saving demo records. Kept the existing projection calculator and direct demo links.
+- Local Chromium decoded all 17 distinct images, switched all 14 desktop views, exercised the viewer, zoom reset, FAQ and rent toggle. No document overflow at 320, 390, 768, 851, 1024 and 1440 px. Checked the public /about destination. Physical phones untested. Production verification follows deployment.
+
 ## 2026-12-21 · Public application source
 
 - Updated docs/index.html to replace the access restriction with Código abierto, a repository button and the README's Run locally section. Retained the demo.
