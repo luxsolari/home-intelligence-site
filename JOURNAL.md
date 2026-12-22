@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Simplify source navigation
+
+- Replaced “Código de Open” with “Código fuente” in docs/index.html and removed the same phrasing from the license paragraph. The heading still identifies Open.
+- Checked that the navigation label points to the existing #codigo section and the old phrase is absent. No link or asset changes. Live check follows deployment.
+
 ## 2026-12-21 — Pair the desktop summaries and remove phone variants
 
 - Used the original light PNG alongside the supplied dark PNG. Removed the phone chapter, shortcuts, gallery entries, styling and six phone files from docs. Kept responsive layout and zoom. Both themes now use the same file naming scheme.
