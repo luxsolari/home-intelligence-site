@@ -6,12 +6,33 @@
 <title>Home Intelligence · Finanzas familiares para Argentina</title>
 <meta name="description" content="Organizá las cuentas de casa en pesos y dólares. Probá Home Intelligence con los datos de una familia ficticia.">
 <link rel="icon" href="assets/icon.svg">
+<script>
+  let theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+  try {
+    const saved = localStorage.getItem('hi-theme')
+    if (saved === 'light' || saved === 'dark') theme = saved
+  } catch {}
+  document.documentElement.dataset.theme = theme
+</script>
 <link rel="stylesheet" href="styles.css">
 <script defer src="script.js"></script>
 </head>
 <body id="inicio">
-<header><a class="brand" href="#inicio"><img src="assets/icon.svg" width="46" height="46" alt="">Home<br>Intelligence</a>
-<nav><a href="#recorrido">Recorrido</a><a href="#codigo">Código</a><a href="#ediciones">Ediciones</a><a href="#demo">Probar demo ↓</a></nav></header>
+<header>
+<div class="mast">
+<a class="brand" href="#inicio"><img src="assets/lockup-master-dark.svg" width="339" height="96" alt="Home Intelligence"></a>
+<nav aria-label="Principal"><a href="#recorrido">Recorrido</a><a href="#codigo">Código de Open</a><a href="#ediciones">Ediciones</a><a href="#demo">Probar demo ↓</a></nav>
+<div class="modes" role="group" aria-label="Tema">
+<button data-mode="light" aria-pressed="false"><span aria-hidden="true">☀</span> Claro</button>
+<button data-mode="dark" aria-pressed="true"><span aria-hidden="true">☾</span> Oscuro</button>
+</div>
+</div>
+<nav class="family" aria-label="Comparar ediciones">
+<a href="#ediciones" data-plan="0" aria-label="Comparar Open"><img src="assets/lockup-open-dark.svg" width="339" height="96" alt="Home Intelligence Open"><span><b>Open ↘</b><span>Disponible</span></span></a>
+<a href="#ediciones" data-plan="1" aria-label="Comparar Personal"><img src="assets/lockup-personal-dark.svg" width="339" height="96" alt="Home Intelligence Personal"><span><b>Personal ↘</b><span>Próximamente</span></span></a>
+<a href="#ediciones" data-plan="2" aria-label="Comparar Pro"><img src="assets/lockup-pro-dark.svg" width="339" height="96" alt="Home Intelligence Pro"><span><b>Pro ↘</b><span>Próximamente</span></span></a>
+</nav>
+</header>
 <main>
 <section class="hero">
 <div><small>Finanzas familiares / Argentina</small>
@@ -45,13 +66,13 @@
 <p>El banco te muestra el saldo de una cuenta. Para hacer las cuentas de casa también necesitás saber qué debe la tarjeta, cuántos dólares hay guardados y cuánto vale lo que invertiste.</p>
 <div class="tour">
 <div class="choices">
-<a href="assets/resumen.jpg">Patrimonio familiar<span>El resumen de Casa Ejemplo estima un patrimonio de US$18.104,90. Al lado del total podés ver qué parte corresponde a cuentas y tarjetas, qué parte a inversiones y qué dólar se usó.</span></a>
-<a href="assets/Cuentas.jpg">Saldos y tarjetas<span>Los pesos y los dólares tienen totales separados. La deuda de las tarjetas también. Más abajo podés revisar las cuentas de cada integrante.</span></a>
-<a href="assets/privacidad.jpg">Importes ocultos<span>Si abrís el resumen en el colectivo, activá Privacidad. Los importes quedan borrosos y podés seguir navegando.</span></a>
+<a href="assets/dark/resumen.jpg">Patrimonio familiar<span>El resumen de Casa Ejemplo estima un patrimonio de US$18.104,90. Al lado del total podés ver qué parte corresponde a cuentas y tarjetas, qué parte a inversiones y qué dólar se usó.</span></a>
+<a href="assets/dark/Cuentas.jpg">Saldos y tarjetas<span>Los pesos y los dólares tienen totales separados. La deuda de las tarjetas también. Más abajo podés revisar las cuentas de cada integrante.</span></a>
+<a href="assets/dark/privacidad.jpg">Importes ocultos<span>Si abrís el resumen en el colectivo, activá Privacidad. Los importes quedan borrosos y podés seguir navegando.</span></a>
 </div>
 <figure>
-<a class="zoom" href="assets/resumen.jpg"><img loading="lazy" width="1280" height="720" src="assets/resumen.jpg" alt="Patrimonio familiar en Casa Ejemplo"></a>
-<figcaption><span>Patrimonio familiar</span><a class="zoom" href="assets/resumen.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/resumen.jpg"><img loading="lazy" width="1440" height="920" src="assets/dark/resumen.jpg" alt="Patrimonio familiar en Casa Ejemplo"></a>
+<figcaption><span>Patrimonio familiar</span><a class="zoom" href="assets/dark/resumen.jpg">Ampliar ↗</a></figcaption>
 </figure>
 </div>
 </article>
@@ -61,13 +82,13 @@
 <p>Apareció un gasto de $92.515 y nadie se acuerda de qué era. En Casa Ejemplo podés seguirle el rastro hasta la compra del 19 de septiembre.</p>
 <div class="tour">
 <div class="choices">
-<a href="assets/Transacciones.jpg">Movimientos<span>Buscá el 19 de septiembre de 2026. Bruno registró una compra en Coto. En el mismo listado figura el saldo de ese día en pesos y dólares.</span></a>
-<a href="assets/buscar.jpg">Búsqueda y filtros<span>Si no recordás la fecha, buscá «Coto». También podés combinar la categoría Supermercado con la cuenta o la persona que cargó el gasto.</span></a>
-<a href="assets/balances.jpg">Balance del año<span>En Balances elegí 2026 y compará los meses por categoría. Podés leer la misma tabla en pesos o en dólares, con la cotización oficial o la cripto.</span></a>
+<a href="assets/dark/Transacciones.jpg">Movimientos<span>Buscá el 19 de septiembre de 2026. Bruno registró una compra en Coto. En el mismo listado figura el saldo de ese día en pesos y dólares.</span></a>
+<a href="assets/dark/buscar.jpg">Búsqueda y filtros<span>Si no recordás la fecha, buscá «Coto». También podés combinar la categoría Supermercado con la cuenta o la persona que cargó el gasto.</span></a>
+<a href="assets/dark/balances.jpg">Balance del año<span>En Balances elegí 2026 y compará los meses por categoría. Podés leer la misma tabla en pesos o en dólares, con la cotización oficial o la cripto.</span></a>
 </div>
 <figure>
-<a class="zoom" href="assets/Transacciones.jpg"><img loading="lazy" width="1280" height="720" src="assets/Transacciones.jpg" alt="Movimientos en Casa Ejemplo"></a>
-<figcaption><span>Movimientos</span><a class="zoom" href="assets/Transacciones.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/Transacciones.jpg"><img loading="lazy" width="1440" height="920" src="assets/dark/Transacciones.jpg" alt="Movimientos en Casa Ejemplo"></a>
+<figcaption><span>Movimientos</span><a class="zoom" href="assets/dark/Transacciones.jpg">Ampliar ↗</a></figcaption>
 </figure>
 </div>
 </article>
@@ -77,14 +98,14 @@
 <p>El alquiler se paga el 5. Una suscripción se renueva una vez al año. Las dos cosas salen del mismo bolsillo, pero es fácil olvidarse de la segunda.</p>
 <div class="tour">
 <div class="choices">
-<a href="assets/Proyecciones.jpg">El mes que viene<span>Elegí el mes y revisá los ingresos y gastos previstos. El balance proyectado cambia a medida que agregás operaciones.</span></a>
-<a href="assets/alquiler.jpg">El alquiler del 5<span>Desde Nueva proyección, cargá el alquiler con su fecha, cuenta e importe. Cuando lo pagues, podés confirmar la operación prevista.</span></a>
-<a href="assets/Suscripciones.jpg">Costo mensual<span>En Casa Ejemplo los servicios suman US$18,77 este mes. El promedio mensual es US$19,60. El gráfico de doce meses muestra cuándo se juntan las renovaciones.</span></a>
-<a href="assets/renovaciones.jpg">Renovaciones<span>Revisá los servicios vencidos y los que siguen a prueba. Si dejaste de usar uno, podés desactivarlo en el registro de la familia.</span></a>
+<a href="assets/dark/Proyecciones.jpg">El mes que viene<span>Elegí el mes y revisá los ingresos y gastos previstos. El balance proyectado cambia a medida que agregás operaciones.</span></a>
+<a href="assets/dark/alquiler.jpg">El alquiler del 5<span>Desde Nueva proyección, cargá el alquiler con su fecha, cuenta e importe. Cuando lo pagues, podés confirmar la operación prevista.</span></a>
+<a href="assets/dark/Suscripciones.jpg">Costo mensual<span>En Casa Ejemplo los servicios suman US$18,77 este mes. El promedio mensual es US$19,60. El gráfico de doce meses muestra cuándo se juntan las renovaciones.</span></a>
+<a href="assets/dark/renovaciones.jpg">Renovaciones<span>Revisá los servicios vencidos y los que siguen a prueba. Si dejaste de usar uno, podés desactivarlo en el registro de la familia.</span></a>
 </div>
 <figure>
-<a class="zoom" href="assets/Proyecciones.jpg"><img loading="lazy" width="1280" height="720" src="assets/Proyecciones.jpg" alt="El mes que viene en Casa Ejemplo"></a>
-<figcaption><span>El mes que viene</span><a class="zoom" href="assets/Proyecciones.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/Proyecciones.jpg"><img loading="lazy" width="1440" height="920" src="assets/dark/Proyecciones.jpg" alt="El mes que viene en Casa Ejemplo"></a>
+<figcaption><span>El mes que viene</span><a class="zoom" href="assets/dark/Proyecciones.jpg">Ampliar ↗</a></figcaption>
 </figure>
 </div>
 </article>
@@ -94,14 +115,14 @@
 <p>En la cartera de Casa Ejemplo hay un CEDEAR, un bono, una fracción de bitcoin y efectivo en dos monedas. ¿Cómo llegás de ahí a un solo número?</p>
 <div class="tour">
 <div class="choices">
-<a href="assets/cartera.jpg">Detalle de la cartera<span>El detalle muestra las cantidades y su valor en ambas monedas. Las tres posiciones suman US$3.137. El efectivo de la cartera se cuenta aparte.</span></a>
-<a href="assets/Activos.jpg">Resultado de la inversión<span>La cartera completa vale US$4.517,28. La ganancia sin realizar es de US$357. Podés ver ambos números sin confundir el valor de la cartera con lo que ganaste.</span></a>
-<a href="assets/movimientos.jpg">Efectivo y operaciones<span>Desde Operaciones podés registrar un depósito, un retiro o una conversión de moneda dentro de la cartera.</span></a>
-<a href="assets/cotizaciones.jpg">Tipos de cambio<span>Compará las cotizaciones del momento con las que tenés guardadas. Las variaciones de un día, una semana y un mes dan contexto a la diferencia.</span></a>
+<a href="assets/dark/cartera.jpg">Detalle de la cartera<span>El detalle muestra las cantidades y su valor en ambas monedas. Las tres posiciones suman US$3.137. El efectivo de la cartera se cuenta aparte.</span></a>
+<a href="assets/dark/Activos.jpg">Resultado de la inversión<span>La cartera completa vale US$4.517,28. La ganancia sin realizar es de US$357. Podés ver ambos números sin confundir el valor de la cartera con lo que ganaste.</span></a>
+<a href="assets/dark/movimientos.jpg">Efectivo y operaciones<span>Desde Operaciones podés registrar un depósito, un retiro o una conversión de moneda dentro de la cartera.</span></a>
+<a href="assets/dark/cotizaciones.jpg">Tipos de cambio<span>Compará las cotizaciones del momento con las que tenés guardadas. Las variaciones de un día, una semana y un mes dan contexto a la diferencia.</span></a>
 </div>
 <figure>
-<a class="zoom" href="assets/cartera.jpg"><img loading="lazy" width="1280" height="720" src="assets/cartera.jpg" alt="Detalle de la cartera en Casa Ejemplo"></a>
-<figcaption><span>Detalle de la cartera</span><a class="zoom" href="assets/cartera.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/cartera.jpg"><img loading="lazy" width="1440" height="920" src="assets/dark/cartera.jpg" alt="Detalle de la cartera en Casa Ejemplo"></a>
+<figcaption><span>Detalle de la cartera</span><a class="zoom" href="assets/dark/cartera.jpg">Ampliar ↗</a></figcaption>
 </figure>
 </div>
 </article>
@@ -111,16 +132,16 @@
 <p>Desde el navegador del celular podés cargar la compra al salir del supermercado, revisar el saldo o consultar qué servicio se renueva este mes.</p>
 <div class="phones">
 <figure>
-<a class="zoom" href="assets/movil-inicio.jpg"><img loading="lazy" width="390" height="844" src="assets/movil-inicio.jpg" alt="Resumen en Casa Ejemplo"></a>
-<figcaption><span>Resumen</span><a class="zoom" href="assets/movil-inicio.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/movil-inicio.jpg"><img loading="lazy" width="390" height="844" src="assets/dark/movil-inicio.jpg" alt="Resumen en Casa Ejemplo"></a>
+<figcaption><span>Resumen</span><a class="zoom" href="assets/dark/movil-inicio.jpg">Ampliar ↗</a></figcaption>
 </figure>
 <figure>
-<a class="zoom" href="assets/movil-transacciones.jpg"><img loading="lazy" width="390" height="844" src="assets/movil-transacciones.jpg" alt="Transacciones en Casa Ejemplo"></a>
-<figcaption><span>Transacciones</span><a class="zoom" href="assets/movil-transacciones.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/movil-transacciones.jpg"><img loading="lazy" width="390" height="844" src="assets/dark/movil-transacciones.jpg" alt="Transacciones en Casa Ejemplo"></a>
+<figcaption><span>Transacciones</span><a class="zoom" href="assets/dark/movil-transacciones.jpg">Ampliar ↗</a></figcaption>
 </figure>
 <figure>
-<a class="zoom" href="assets/movil-suscripciones.jpg"><img loading="lazy" width="390" height="844" src="assets/movil-suscripciones.jpg" alt="Suscripciones en Casa Ejemplo"></a>
-<figcaption><span>Suscripciones</span><a class="zoom" href="assets/movil-suscripciones.jpg">Ampliar ↗</a></figcaption>
+<a class="zoom" href="assets/dark/movil-suscripciones.jpg"><img loading="lazy" width="390" height="844" src="assets/dark/movil-suscripciones.jpg" alt="Suscripciones en Casa Ejemplo"></a>
+<figcaption><span>Suscripciones</span><a class="zoom" href="assets/dark/movil-suscripciones.jpg">Ampliar ↗</a></figcaption>
 </figure>
 </div></article>
 </section>
@@ -133,59 +154,53 @@
 </div>
 <a class="cta" href="https://home-intelligence-demo.vercel.app/">Abrir la demo ↗</a>
 </section>
-<section id="codigo"><small>03 / Código</small>
-<h2>Código abierto</h2>
-<p>Home Intelligence Open está hecha con Next.js, TypeScript y Supabase. La aplicación se distribuye bajo <a href="assets/app-license.txt">licencia MIT</a>.</p>
+<section id="codigo"><small>03 / Home Intelligence Open</small>
+<h2>Open es de código abierto</h2>
+<p>La edición web usa Next.js, TypeScript y Supabase. El código de Open se distribuye bajo <a href="assets/app-license.txt">licencia MIT</a>.</p>
 <p>Podés revisar el código, adaptarlo a las necesidades de tu familia e instalarlo en tu propio servidor. Para probarlo en tu computadora, seguí la <a href="https://github.com/luxsolari/home-intelligence#run-locally">guía de instalación local ↗</a>.</p>
-<a class="cta" href="https://github.com/luxsolari/home-intelligence">Ver código en GitHub ↗</a>
+<a class="cta" href="https://github.com/luxsolari/home-intelligence">Ver Open en GitHub ↗</a>
 <details><summary>¿Qué necesito para probar el código?</summary>
 <p>Node.js 20.9 o posterior, pnpm, la herramienta de línea de comandos de Supabase y Docker Desktop, Colima o Podman. La guía del repositorio explica cómo levantar los servicios locales y configurar la aplicación.</p></details>
 <details><summary>¿Puedo usar datos de ejemplo en mi computadora?</summary>
 <p>Sí. El repositorio incluye <code>pnpm seed:demo</code> para cargar una familia ficticia en la base de datos local. Seguí las instrucciones del repositorio en una instalación de prueba.</p></details>
-<details><summary>¿Dónde veo qué cambió?</summary>
+<details><summary>¿Dónde veo qué cambió en Open?</summary>
 <p>En el <a href="https://home-intelligence-demo.vercel.app/about">historial de versiones ↗</a> podés consultar las novedades y correcciones de la aplicación.</p></details>
 </section>
 <section id="ediciones">
 <small>04 / Ediciones</small>
-<h2>¿Cómo llevás las cuentas?</h2>
-<p>Hoy podés instalar Open en tu servidor. Personal y Pro serán aplicaciones de escritorio para macOS y Windows. La elección depende de dónde querés guardar tus datos y con quién llevás las cuentas.</p>
-<div class="editions">
-<article>
-<h3><img src="assets/lockup-open-dark.svg" alt="Home Intelligence Open"></h3>
-<strong>Disponible · Código abierto</strong>
-<h4>Open</h4>
-<p>Si querés administrar tu propia instalación, podés usar la aplicación web que viste en la demo y adaptar el código.</p>
-<ul>
-<li>Invitá a tu familia y elegí qué puede hacer cada integrante.</li>
-<li>Seguí tus inversiones en Activos, incluido en la versión actual.</li>
-<li>Vos te ocupás del alojamiento, las actualizaciones y las copias de seguridad.</li>
-</ul>
-<a href="https://github.com/luxsolari/home-intelligence">Ver Open en GitHub ↗</a>
-</article>
-<article>
-<h3><img src="assets/lockup-personal-dark.svg" alt="Home Intelligence Personal"></h3>
-<strong>Próximamente · De pago</strong>
-<h4>Personal</h4>
-<p>Una aplicación para una sola persona. Vas a poder usarla sin conexión a internet y sin registrarte.</p>
-<ul>
-<li>Los datos quedarán en tu computadora, sin sincronización entre dispositivos.</li>
-<li>Vas a poder registrar gastos, ingresos y transferencias en pesos y dólares.</li>
-<li>Incluirá balances, proyecciones y suscripciones. La gestión de inversiones queda fuera de esta edición.</li>
-</ul>
-</article>
-<article>
-<h3><img src="assets/lockup-pro-dark.svg" alt="Home Intelligence Pro"></h3>
-<strong>Próximamente · De pago</strong>
-<h4>Pro</h4>
-<p>Si en casa se reparten los gastos, con Pro van a poder llevar las cuentas desde distintos dispositivos. Home Intelligence se ocupará del servidor y la sincronización.</p>
-<ul>
-<li>Cada integrante tendrá su cuenta, con permisos para administrar, cargar movimientos o solo consultar.</li>
-<li>La sincronización requerirá conexión a internet.</li>
-<li>Activos permitirá seguir carteras, operaciones y la evolución de las inversiones.</li>
-</ul>
-</article>
+<h2>Compará las ediciones</h2>
+<p>Open es la aplicación web que viste en la demo. Personal y Pro serán las ediciones de escritorio para macOS y Windows.</p>
+<div class="compare-bar">
+<p aria-live="polite" id="fit">Con Open, vos administrás el servidor, las actualizaciones y las copias de seguridad.</p>
+<label><input type="checkbox" id="differences">Solo diferencias</label>
 </div>
-<p class="release-note">Las funciones de Personal y Pro están previstas para las versiones de escritorio. Todavía no hay precios ni fechas de lanzamiento anunciados.</p>
+<table aria-label="Funciones y disponibilidad por edición">
+<thead><tr><th scope="col">Edición</th>
+<th scope="col"><button data-plan="0" aria-pressed="true">Open</button></th>
+<th scope="col"><button data-plan="1" aria-pressed="false">Personal</button></th>
+<th scope="col"><button data-plan="2" aria-pressed="false">Pro</button></th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">Disponibilidad</th><td>Disponible</td><td>Próxima&shy;mente</td><td>Próxima&shy;mente</td></tr>
+<tr><th scope="row">Aplicación</th><td>Web</td><td>Escritorio</td><td>Escritorio</td></tr>
+<tr><th scope="row">Plataforma</th><td>Navegador</td><td>macOS y Windows</td><td>macOS y Windows</td></tr>
+<tr><th scope="row">Precio</th><td>Gratis¹</td><td>De pago</td><td>De pago</td></tr>
+<tr><th scope="row">Usuarios</th><td>Varios</td><td>Uno</td><td>Varios</td></tr>
+<tr><th scope="row">Dónde se guardan los datos</th><td>Tu servidor</td><td>Tu computadora</td><td>Servicio de Home Intelligence</td></tr>
+<tr><th scope="row">Sincronización entre dispositivos</th><td>A tu cargo</td><td><span aria-hidden="true">—</span><span class="sr">No</span></td><td>Gestionada</td></tr>
+<tr><th scope="row">Uso sin conexión</th><td>Según la instalación</td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td>Por definir²</td></tr>
+<tr><th scope="row">Permisos e invitaciones</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">—</span><span class="sr">No</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+<tr class="shared"><th scope="row">Gastos, ingresos y transferencias</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+<tr class="shared"><th scope="row">Pesos y dólares</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+<tr class="shared"><th scope="row">Balances y proyecciones</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+<tr class="shared"><th scope="row">Suscripciones</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+<tr><th scope="row">Inversiones (Activos)</th><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td><td><span aria-hidden="true">—</span><span class="sr">No</span></td><td><span aria-hidden="true">✓</span><span class="sr">Sí</span></td></tr>
+</tbody>
+</table>
+<div class="notes"><p>¹ Open tiene licencia MIT. El alojamiento y los servicios que contrates corren por tu cuenta.</p>
+<p>² Pro necesitará conexión para sincronizar los datos. La posibilidad de usarla sin conexión todavía está en evaluación.</p>
+<p>Las funciones de escritorio están previstas. Todavía no hay precios ni fechas de lanzamiento anunciados.</p></div>
+<a class="cta" href="https://github.com/luxsolari/home-intelligence">Ver Open en GitHub ↗</a>
 </section>
 </main>
 <dialog aria-label="Capturas de Casa Ejemplo">

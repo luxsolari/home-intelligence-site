@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 — Match the walkthrough to the theme and compare editions by feature
+
+- Updated docs/index.html, styles.css and script.js. Shared type sizes, initial system theme, saved light/dark preference, four linked brand signatures and Open-specific licensing. Replaced edition cards with a selectable table and differences filter. Desktop editions remain upcoming.
+- Captured 17 paired views from the public Bruno demo in docs/assets/light and dark, including three mobile views per theme. No records submitted. Retired the mixed originals from Pages and retained their history. Added the official master and light edition assets.
+- Chromium loaded the theme-specific logos and all 34 images, exercised the gallery, calculator, plan links, filter and reload preference, and checked document width at 11 sizes in each theme. Visual review caught a calculator rule crossing out the filter. Scoped it to the fieldset and retested. Live verification follows Pages deployment. No device testing.
+
 ## 2026-12-21 — Compare the three Home Intelligence editions
 
 - Added #ediciones after the setup FAQ in docs/index.html, responsive rules in docs/styles.css and the three original dark edition SVGs under docs/assets.

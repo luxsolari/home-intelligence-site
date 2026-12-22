@@ -37,7 +37,8 @@ magnify.onclick = photo.onclick = () => setZoom(!canvas.classList.contains('magn
 function openSlide(index) {
   setZoom(false)
   current = (index + slides.length) % slides.length
-  const {src, title} = slides[current]
+  const {source, title} = slides[current]
+  const src = source.href
   photo.src = src
   photo.alt = title + ' en Casa Ejemplo'
   viewer.querySelector('span').textContent = (current + 1) + ' / ' + slides.length + ' · ' + title
@@ -52,7 +53,7 @@ for (const tour of document.querySelectorAll('.tour')) {
   let selected
   for (const link of links) {
     const title = link.firstChild.textContent
-    const index = slides.push({title, src: link.href}) - 1
+    const index = slides.push({title, source: link}) - 1
     function select() {
       selected = index
       for (const item of links) item.setAttribute('aria-current', String(link === item))
@@ -69,7 +70,7 @@ for (const tour of document.querySelectorAll('.tour')) {
 
 for (const figure of document.querySelectorAll('.phones figure')) {
   const title = figure.querySelector('span').textContent + ' · Celular'
-  const index = slides.push({title, src: figure.querySelector('img').src}) - 1
+  const index = slides.push({title, source: figure.querySelector('a')}) - 1
   for (const link of figure.querySelectorAll('a')) intercept(link, () => openSlide(index))
 }
 
@@ -83,3 +84,50 @@ viewer.addEventListener('keydown', event => {
 viewer.addEventListener('click', event => {
   if (event.target === viewer) viewer.close()
 })
+
+const modes = document.querySelectorAll('[data-mode]')
+function applyTheme(mode) {
+  document.documentElement.dataset.theme = mode
+  for (const button of modes) button.setAttribute('aria-pressed', String(button.dataset.mode === mode))
+  for (const logo of document.querySelectorAll('header img')) {
+    logo.src = logo.src.replace(/-(dark|light)\.svg$/, '-' + mode + '.svg')
+  }
+  for (const el of document.querySelectorAll('#recorrido img, #recorrido a[href$=".jpg"]')) {
+    const key = el.tagName === 'IMG' ? 'src' : 'href'
+    el[key] = el[key].replace(/assets\/(dark|light)\//, 'assets/' + mode + '/')
+  }
+  if (viewer.open) openSlide(current)
+}
+applyTheme(document.documentElement.dataset.theme)
+for (const button of modes) {
+  button.onclick = () => {
+    applyTheme(button.dataset.mode)
+    try { localStorage.setItem('hi-theme', button.dataset.mode) } catch {}
+  }
+}
+
+const table = document.querySelector('#ediciones table')
+const summaries = [
+  'Con Open, vos administrás el servidor, las actualizaciones y las copias de seguridad.',
+  'Personal está pensada para una sola persona. Vas a poder usarla sin registrarte y sin conexión.',
+  'Con Pro, cada integrante tendrá su cuenta y la familia podrá compartir los datos sin administrar un servidor.'
+]
+function focusPlan(index) {
+  for (const row of table.rows) {
+    for (const cell of row.cells) cell.classList.toggle('selected', cell.cellIndex === index + 1)
+  }
+  for (const button of table.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(Number(button.dataset.plan) === index))
+  }
+  document.querySelector('#fit').textContent = summaries[index]
+}
+for (const control of document.querySelectorAll('[data-plan]')) {
+  control.addEventListener('click', () => focusPlan(Number(control.dataset.plan)))
+}
+focusPlan(0)
+const differences = document.querySelector('#differences')
+function filterRows() {
+  for (const row of table.querySelectorAll('.shared')) row.hidden = differences.checked
+}
+differences.addEventListener('change', filterRows)
+filterRows()
