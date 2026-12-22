@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home Intelligence · Finanzas familiares para Argentina</title>
+<meta name="description" content="Organizá las cuentas de casa en pesos y dólares. Probá Home Intelligence con los datos de una familia ficticia.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body id="inicio">
+<header><a class="brand" href="#inicio"><img src="assets/icon.svg" width="46" height="46" alt="">Home<br>Intelligence</a>
+<nav><a href="#recorrido">Recorrido</a><a href="#codigo">Código</a><a href="#demo">Probar demo ↓</a></nav></header>
+<main>
+<section class="hero">
+<div><small>Finanzas familiares / Argentina</small>
+<h1>Hoy cobraste.<br>¿Cuánta de<br>esa plata <em>ya<br>tiene dueño?</em></h1>
+<p>Con Home Intelligence podés llevar las cuentas de casa en pesos y dólares y ver cuánto te va a quedar después de pagar lo que vence este mes.</p>
+<a class="cta" href="https://home-intelligence-demo.vercel.app/">Abrir la demo ↗</a>
+<a class="more" href="#recorrido">Ver por dentro ↓</a></div>
+<div class="sheet">
+<div class="stamp">Enero <span>Ejemplo / ARS</span></div>
+<div class="salary">Sueldo <b>$ 1.200.000</b></div>
+<div class="bar" aria-hidden="true"></div>
+<fieldset><legend>Elegí los pagos a descontar</legend>
+<label><input type="checkbox" checked value="450000"><time>05</time> Alquiler <b>$ 450.000</b></label>
+<label><input type="checkbox" checked value="38000"><time>10</time> Internet <b>$ 38.000</b></label>
+<label><input type="checkbox" checked value="92000"><time>16</time> Expensas <b>$ 92.000</b></label>
+</fieldset>
+<div class="total">Te quedan<output>$ 620.000</output></div>
+</div></section>
+<section id="recorrido">
+<small>01 / Por dentro</small>
+<h2>Las cuentas de casa</h2>
+<div class="tour"><div id="choices">
+<a href="assets/resumen.jpg">Resumen<span>Consultá el patrimonio familiar y la cotización que se usó para calcularlo.</span></a>
+<a href="assets/Cuentas.jpg">Cuentas<span>Revisá cuánto hay en cada cuenta, en pesos y en dólares.</span></a>
+<a href="assets/Transacciones.jpg">Transacciones<span>Buscá un gasto por persona o categoría.</span></a>
+<a href="assets/Proyecciones.jpg">Proyecciones<span>Anotá el alquiler del 5 y mirá cómo te queda el saldo antes de hacer la transferencia.</span></a>
+<a href="assets/Suscripciones.jpg">Suscripciones<span>Consultá cuándo se renueva cada servicio y cuánto pagás por mes.</span></a>
+<a href="assets/Activos.jpg">Activos<span>Seguí las inversiones de la familia y el valor de cada posición.</span></a>
+</div>
+<figure><a href="assets/resumen.jpg"><img width="1280" height="720" src="assets/resumen.jpg" alt="Resumen de Casa Ejemplo"></a><figcaption>Casa Ejemplo / Datos ficticios <a href="assets/resumen.jpg">Ampliar ↗</a></figcaption></figure></div>
+</section>
+<section id="demo"><small>02 / Demo pública</small>
+<h2>Entrá a Casa Ejemplo</h2>
+<p>Cada integrante tiene permisos distintos. Los datos son ficticios y se restablecen cada hora. Usá datos inventados si cargás un gasto.</p>
+<div class="roles"><div><h3>Clara</h3>Recorré la aplicación en modo de solo lectura.</div>
+<div><h3>Bruno</h3>Cargá un gasto y volvé al resumen para ver qué cambió.</div></div>
+<a class="cta" href="https://home-intelligence-demo.vercel.app/">Abrir la demo ↗</a>
+</section>
+<section id="codigo"><small>03 / Código</small>
+<h2>En tu propio servidor</h2>
+<p>Home Intelligence está hecha con Next.js, TypeScript y Supabase. La aplicación se distribuye bajo <a href="assets/app-license.txt">licencia MIT</a>.</p>
+<p>Por ahora el repositorio es privado. Si tenés acceso, podés <a href="https://github.com/luxsolari/home-intelligence">revisar el código ↗</a>, modificarlo e instalarlo en tu servidor.</p>
+</section></main>
+<footer><a href="https://luxsolari.is-a.dev/">Lux Solari ↗</a><a href="#inicio">Volver arriba ↑</a></footer>
+</body></html>
