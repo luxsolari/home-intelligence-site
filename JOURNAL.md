@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Preserve the original Pages URLs
+
+- The active site is maintained in homeintelligence/homeintelligence.github.io. This former site now forwards docs/index.html and docs/legal.html to their equivalents, keeping query strings and fragments with JavaScript. Included a fallback link and no-script refresh. Left existing asset URLs intact.
+- Checked both destinations and the redirect diff. GitHub does not redirect project Pages when a repository moves. Verify the old production links after deployment.
+
 ## 2026-12-21 — Identify Supabase Auth and Storage
 
 - Updated the Supabase caption in docs/index.html to “Autenticación y almacenamiento”. Verified Auth calls and avatar storage in the application. Checked the one-line site diff and whitespace. PostgreSQL and Vercel labels unchanged. Live verification follows deployment.
