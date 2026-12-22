@@ -1,5 +1,9 @@
 # Home Intelligence site
 
+## 2026-12-21 — Identify Supabase Auth and Storage
+
+- Updated the Supabase caption in docs/index.html to “Autenticación y almacenamiento”. Verified Auth calls and avatar storage in the application. Checked the one-line site diff and whitespace. PostgreSQL and Vercel labels unchanged. Live verification follows deployment.
+
 ## 2026-12-21 — Shorten the Vercel label
 
 - Changed only the Vercel caption in docs/index.html to “Infraestructura”. Kept the link and Supabase caption. Checked the single-line diff and whitespace. Live verification follows deployment.
