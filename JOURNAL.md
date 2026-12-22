@@ -1,5 +1,9 @@
 # Home Intelligence site
 
+## 2026-12-21 — Shorten the Vercel label
+
+- Changed only the Vercel caption in docs/index.html to “Infraestructura”. Kept the link and Supabase caption. Checked the single-line diff and whitespace. Live verification follows deployment.
+
 ## 2026-12-21 — Show all eight technologies in two desktop rows
 
 - Added the PostgreSQL press elephant (docs/assets/tech/postgresql.png) and the inline shadcn/ui logo from apps/v4/components/icons.tsx in docs/index.html. Updated Supabase to “Autenticación e infraestructura”. CSS uses four columns above 760px and two below or at that width.
