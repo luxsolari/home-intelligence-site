@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Identify the technologies behind Open and the hosted demo
+
+- Added six linked marks and Spanish role labels in docs/index.html, responsive styling in docs/styles.css and theme switching in docs/script.js. The nine SVGs under docs/assets/tech come from vercel.com/geist/brands, react.dev/images/brand, typescriptlang.org/branding, tailwindcss.com/brand and supabase.com/brand.
+- Checked app package.json and Tailwind import. Identified Vercel as demo hosting only. Local assets avoid external image requests. Chromium decoded all six icons in both themes and checked eight widths. Production check follows Pages deployment.
+
 ## 2026-12-21 — Publish Spanish legal, use and privacy notices
 
 - Added docs/legal.html and updated docs/index.html and docs/styles.css. Both footers link to the notices and Open’s MIT license. Added terms and privacy links near demo access.

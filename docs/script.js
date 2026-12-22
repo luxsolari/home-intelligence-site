@@ -83,7 +83,7 @@ const modes = document.querySelectorAll('[data-mode]')
 function applyTheme(mode) {
   document.documentElement.dataset.theme = mode
   for (const button of modes) button.setAttribute('aria-pressed', String(button.dataset.mode === mode))
-  for (const logo of document.querySelectorAll('header img')) {
+  for (const logo of document.querySelectorAll('header img, .tech img[src$="-dark.svg"], .tech img[src$="-light.svg"]')) {
     logo.src = logo.src.replace(/-(dark|light)\.svg$/, '-' + mode + '.svg')
   }
   for (const el of document.querySelectorAll('#recorrido img, #recorrido .choices a, #recorrido a.zoom')) {
