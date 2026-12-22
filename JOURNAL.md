@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 · Public application source
+
+- Updated docs/index.html to replace the access restriction with Código abierto, a repository button and the README's Run locally section. Retained the demo.
+- Confirmed public visibility, MIT metadata and HTTP 200 without authentication. Checked the README heading and removed the obsolete private claim. Live verification follows Pages deployment.
+
 ## 2026-12-21 · Published on GitHub Pages
 
 - GitHub rejected private Pages with HTTP 422. Lux authorized making the showcase public. The app remains private.
