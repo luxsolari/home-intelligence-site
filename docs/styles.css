@@ -201,3 +201,22 @@ td [aria-hidden]{font:700 1.25rem/1.2 system-ui}
   .more{display:block;margin:18px 0 0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Legal information */
+footer,footer nav,.legal-head nav{flex-wrap:wrap;gap:16px 24px}
+footer nav a{text-decoration:underline}
+.demo-links{font-size:var(--label);font-family:Mono,monospace;font-weight:bold}
+.legal main{max-width:760px;margin:auto;overflow-wrap:anywhere}
+.legal-head{padding:clamp(44px,6vw,80px) 0;border-top:1px solid var(--line)}
+.legal-head nav{justify-content:flex-start;margin-top:32px}
+.legal h1{font-size:var(--section)}
+.legal h2{font-size:var(--title)}
+.legal h3{font-size:var(--subhead);letter-spacing:-.035em;line-height:1.2;margin:36px 0 12px}
+.legal p{max-width:none;line-height:1.65;margin:14px 0}
+.legal p a,.legal strong,.legal time{color:var(--paper)}
+.legal p a:hover{color:var(--red)}
+.legal .mast a.more{margin:0}
+@media(max-width:650px){
+  footer{align-items:flex-start;flex-direction:column}
+  footer nav{justify-content:flex-start}
+}

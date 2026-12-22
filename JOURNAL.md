@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 — Publish Spanish legal, use and privacy notices
+
+- Added docs/legal.html and updated docs/index.html and docs/styles.css. Both footers link to the notices and Open’s MIT license. Added terms and privacy links near demo access.
+- Checked public author email, demo login analytics script, app session and storage code, GitHub Pages IP logging, provider documentation and Argentine statutory sources. Chromium tested three anchors and MIT in both themes, with four widths per page. Live checks follow deployment.
+- Left the postal address out at the owner's direction. Article 6 applicability, provider retention and transfer arrangements remain for legal review. Avoided claiming all demo data vanishes hourly or setting future sales terms.
+
 ## 2026-12-21 — Simplify source navigation
 
 - Replaced “Código de Open” with “Código fuente” in docs/index.html and removed the same phrasing from the license paragraph. The heading still identifies Open.
