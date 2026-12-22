@@ -11,7 +11,7 @@
 </head>
 <body id="inicio">
 <header><a class="brand" href="#inicio"><img src="assets/icon.svg" width="46" height="46" alt="">Home<br>Intelligence</a>
-<nav><a href="#recorrido">Recorrido</a><a href="#codigo">Código</a><a href="#demo">Probar demo ↓</a></nav></header>
+<nav><a href="#recorrido">Recorrido</a><a href="#codigo">Código</a><a href="#ediciones">Ediciones</a><a href="#demo">Probar demo ↓</a></nav></header>
 <main>
 <section class="hero">
 <div><small>Finanzas familiares / Argentina</small>
@@ -135,7 +135,7 @@
 </section>
 <section id="codigo"><small>03 / Código</small>
 <h2>Código abierto</h2>
-<p>Home Intelligence está hecha con Next.js, TypeScript y Supabase. La aplicación se distribuye bajo <a href="assets/app-license.txt">licencia MIT</a>.</p>
+<p>Home Intelligence Open está hecha con Next.js, TypeScript y Supabase. La aplicación se distribuye bajo <a href="assets/app-license.txt">licencia MIT</a>.</p>
 <p>Podés revisar el código, adaptarlo a las necesidades de tu familia e instalarlo en tu propio servidor. Para probarlo en tu computadora, seguí la <a href="https://github.com/luxsolari/home-intelligence#run-locally">guía de instalación local ↗</a>.</p>
 <a class="cta" href="https://github.com/luxsolari/home-intelligence">Ver código en GitHub ↗</a>
 <details><summary>¿Qué necesito para probar el código?</summary>
@@ -144,7 +144,50 @@
 <p>Sí. El repositorio incluye <code>pnpm seed:demo</code> para cargar una familia ficticia en la base de datos local. Seguí las instrucciones del repositorio en una instalación de prueba.</p></details>
 <details><summary>¿Dónde veo qué cambió?</summary>
 <p>En el <a href="https://home-intelligence-demo.vercel.app/about">historial de versiones ↗</a> podés consultar las novedades y correcciones de la aplicación.</p></details>
-</section></main>
+</section>
+<section id="ediciones">
+<small>04 / Ediciones</small>
+<h2>¿Cómo llevás las cuentas?</h2>
+<p>Hoy podés instalar Open en tu servidor. Personal y Pro serán aplicaciones de escritorio para macOS y Windows. La elección depende de dónde querés guardar tus datos y con quién llevás las cuentas.</p>
+<div class="editions">
+<article>
+<h3><img src="assets/lockup-open-dark.svg" alt="Home Intelligence Open"></h3>
+<strong>Disponible · Código abierto</strong>
+<h4>Open</h4>
+<p>Si querés administrar tu propia instalación, podés usar la aplicación web que viste en la demo y adaptar el código.</p>
+<ul>
+<li>Invitá a tu familia y elegí qué puede hacer cada integrante.</li>
+<li>Seguí tus inversiones en Activos, incluido en la versión actual.</li>
+<li>Vos te ocupás del alojamiento, las actualizaciones y las copias de seguridad.</li>
+</ul>
+<a href="https://github.com/luxsolari/home-intelligence">Ver Open en GitHub ↗</a>
+</article>
+<article>
+<h3><img src="assets/lockup-personal-dark.svg" alt="Home Intelligence Personal"></h3>
+<strong>Próximamente · De pago</strong>
+<h4>Personal</h4>
+<p>Una aplicación para una sola persona. Vas a poder usarla sin conexión a internet y sin registrarte.</p>
+<ul>
+<li>Los datos quedarán en tu computadora, sin sincronización entre dispositivos.</li>
+<li>Vas a poder registrar gastos, ingresos y transferencias en pesos y dólares.</li>
+<li>Incluirá balances, proyecciones y suscripciones. La gestión de inversiones queda fuera de esta edición.</li>
+</ul>
+</article>
+<article>
+<h3><img src="assets/lockup-pro-dark.svg" alt="Home Intelligence Pro"></h3>
+<strong>Próximamente · De pago</strong>
+<h4>Pro</h4>
+<p>Si en casa se reparten los gastos, con Pro van a poder llevar las cuentas desde distintos dispositivos. Home Intelligence se ocupará del servidor y la sincronización.</p>
+<ul>
+<li>Cada integrante tendrá su cuenta, con permisos para administrar, cargar movimientos o solo consultar.</li>
+<li>La sincronización requerirá conexión a internet.</li>
+<li>Activos permitirá seguir carteras, operaciones y la evolución de las inversiones.</li>
+</ul>
+</article>
+</div>
+<p class="release-note">Las funciones de Personal y Pro están previstas para las versiones de escritorio. Todavía no hay precios ni fechas de lanzamiento anunciados.</p>
+</section>
+</main>
 <dialog aria-label="Capturas de Casa Ejemplo">
 <div class="tools"><button id="back" aria-label="Anterior">←</button><span aria-live="polite"></span><button id="next" aria-label="Siguiente">→</button><button id="magnify" aria-pressed="false">Zoom +</button><button id="close">Cerrar ×</button></div>
 <div class="canvas"><img alt=""></div>

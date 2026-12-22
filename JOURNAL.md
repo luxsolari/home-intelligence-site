@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 — Compare the three Home Intelligence editions
+
+- Added #ediciones after the setup FAQ in docs/index.html, responsive rules in docs/styles.css and the three original dark edition SVGs under docs/assets.
+- Open is available with Activos. Personal and Pro are planned paid desktop editions for macOS and Windows. No prices, release dates or Pro offline claims. Only Open links to available code.
+- Local Chromium decoded the three SVGs and 17 demo views. Checked overflow at eight widths from 320 to 1440 and inspected desktop and phone screenshots. Production check follows Pages deployment.
+
 ## 2026-12-21 — Expand the Casa Ejemplo walkthrough
 
 - Replaced the single six-view selector with four task-based chapters, three mobile views, a keyboard-accessible viewer with zoom, demo exercises and setup questions. Files in docs/index.html, script.js, styles.css and assets.
