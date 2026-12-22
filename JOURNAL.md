@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Explain what the account figures tell you
+
+- Reframed the opening of #recorrido and #cuentas in docs/index.html around spotting a spending trend, projecting its impact and distinguishing net worth from cash on hand. No AI or automatic advice claims.
+- Checked the five Spanish text changes in Chromium at four widths from 320 to 1440, including light and dark layouts. No asset or behavior changes. Public verification follows deployment.
+
 ## 2026-12-21 — Focus the tour on everyday tasks and sharpen the gallery
 
 - Revised docs/index.html and script.js to remove named demo scenarios and fixed example balances from the tour. Kept the shared fictional data notice at demo entry. Capped the enlarged image width in styles.css.
