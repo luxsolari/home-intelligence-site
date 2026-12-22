@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Show all eight technologies in two desktop rows
+
+- Added the PostgreSQL press elephant (docs/assets/tech/postgresql.png) and the inline shadcn/ui logo from apps/v4/components/icons.tsx in docs/index.html. Updated Supabase to “Autenticación e infraestructura”. CSS uses four columns above 760px and two below or at that width.
+- Checked the eight visible marks, row and column counts, label and document width in Chromium at eight widths in both themes. Reviewed desktop and narrow screenshots. Live verification follows Pages deployment.
+
 ## 2026-12-21 — Identify the technologies behind Open and the hosted demo
 
 - Added six linked marks and Spanish role labels in docs/index.html, responsive styling in docs/styles.css and theme switching in docs/script.js. The nine SVGs under docs/assets/tech come from vercel.com/geist/brands, react.dev/images/brand, typescriptlang.org/branding, tailwindcss.com/brand and supabase.com/brand.
