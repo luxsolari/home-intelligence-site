@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 — Focus the tour on everyday tasks and sharpen the gallery
+
+- Revised docs/index.html and script.js to remove named demo scenarios and fixed example balances from the tour. Kept the shared fictional data notice at demo entry. Capped the enlarged image width in styles.css.
+- Recaptured docs/assets/{light,dark} in Chromium at 2×, hiding the demo banner only during capture and framing desktop views around the work area. No demo records saved. Archived previous JPEGs and capture PNGs outside the site. Lossless WebP decoded RGB matched all 34 originals. Inspected both themes side by side.
+- Chromium checked 28 desktop views at 2304×1728 and six mobile views at 780×1688, gallery controls, theme selection and document width at 11 sizes. Live verification follows deployment. No physical device checks.
+
 ## 2026-12-21 — Match the walkthrough to the theme and compare editions by feature
 
 - Updated docs/index.html, styles.css and script.js. Shared type sizes, initial system theme, saved light/dark preference, four linked brand signatures and Open-specific licensing. Replaced edition cards with a selectable table and differences filter. Desktop editions remain upcoming.

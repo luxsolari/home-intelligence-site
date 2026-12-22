@@ -111,7 +111,7 @@ dialog{padding:8px}
 }
 .canvas{overflow:auto;max-height:calc(94dvh - 146px)}
 .canvas img{cursor:zoom-in}
-.magnified img{width:max(180%,1100px);max-height:none;cursor:zoom-out}
+.magnified img{width:clamp(1152px,180%,2304px);max-height:none;cursor:zoom-out}
 .magnified img[src*="movil-"]{width:max(120%,500px);max-width:780px}
 
 /* Masthead and edition shortcuts */
