@@ -1,5 +1,11 @@
 # Home Intelligence site
 
+## 2026-12-21 · Published on GitHub Pages
+
+- GitHub rejected private Pages with HTTP 422. Lux authorized making the showcase public. The app remains private.
+- Run 50947724826 deployed main /docs at https://luxsolari.github.io/home-intelligence-site/. HTTP 200 and live Chromium checks repeated at all four widths, including the six screenshots and rent toggle.
+- No outstanding deployment steps. Demo login page inspected without submitting any transactions.
+
 ## 2026-12-21 · First Spanish showcase
 
 - Added docs/index.html, styles.css, script.js and assets. Used the application's fonts and mark, the Casa Ejemplo demo captures from December 21 and the launch question.
