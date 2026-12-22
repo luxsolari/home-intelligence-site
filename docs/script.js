@@ -68,12 +68,6 @@ for (const tour of document.querySelectorAll('.tour')) {
   for (const target of zoom) intercept(target, () => openSlide(selected))
 }
 
-for (const figure of document.querySelectorAll('.phones figure')) {
-  const title = figure.querySelector('span').textContent + ' · Celular'
-  const index = slides.push({title, source: figure.querySelector('a')}) - 1
-  for (const link of figure.querySelectorAll('a')) intercept(link, () => openSlide(index))
-}
-
 viewer.querySelector('#close').onclick = () => viewer.close()
 viewer.querySelector('#next').onclick = () => openSlide(current + 1)
 viewer.querySelector('#back').onclick = () => openSlide(current - 1)
@@ -94,9 +88,7 @@ function applyTheme(mode) {
   }
   for (const el of document.querySelectorAll('#recorrido img, #recorrido .choices a, #recorrido a.zoom')) {
     const key = el.tagName === 'IMG' ? 'src' : 'href'
-    const summary = mode === 'dark' ? 'resumen.png' : 'resumen.webp'
-    el[key] = el[key].replace(/resumen\.(png|webp)$/, summary)
-      .replace(/assets\/(dark|light)\//, 'assets/' + mode + '/')
+    el[key] = el[key].replace(/assets\/(dark|light)\//, 'assets/' + mode + '/')
   }
   if (viewer.open) openSlide(current)
 }

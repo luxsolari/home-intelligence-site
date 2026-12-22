@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Pair the desktop summaries and remove phone variants
+
+- Used the original light PNG alongside the supplied dark PNG. Removed the phone chapter, shortcuts, gallery entries, styling and six phone files from docs. Kept responsive layout and zoom. Both themes now use the same file naming scheme.
+- Local Chromium checked all 14 desktop images per theme, native dimensions, original links, no phone references, gallery controls and layout at 11 widths. Public hash verification follows deployment. Files in docs/assets, index.html, script.js and styles.css.
+
 ## 2026-12-21 — Replace the dark desktop summary
 
 - Used the supplied PNG unchanged for Patrimonio familiar in docs/assets/dark/resumen.png. Updated docs/index.html and docs/script.js for the different formats in each theme. Preserved the light and phone captures.

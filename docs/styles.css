@@ -76,7 +76,6 @@ article h3{font-size:var(--title);margin:18px 0}
 article p{max-width:68ch;margin-bottom:36px}
 .choices [aria-current=true]::before{content:"→ "}
 .choices span{line-height:1.5}
-.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;max-width:1020px;margin:auto}
 .zoom{cursor:zoom-in}
 .zoom:hover img{border-color:var(--red)}
 .roles h3{margin-bottom:6px}
@@ -97,12 +96,8 @@ button{cursor:pointer;min-height:44px;min-width:44px;font:inherit;background:tra
 @media(max-width:850px){
 .tour{gap:20px}
 .choices a{padding:10px 0}
-.phones{gap:14px}
-.phones figcaption{flex-wrap:wrap}
 }
 @media(max-width:650px){
-.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px}
-.phones figure{flex:0 0 80%;scroll-snap-align:start}
 .tools span{order:-1;flex-basis:100%}
 .tools{flex-wrap:wrap}
 #close{margin-left:auto}
@@ -112,7 +107,6 @@ dialog{padding:8px}
 .canvas{overflow:auto;max-height:calc(94dvh - 146px)}
 .canvas img{cursor:zoom-in}
 .magnified img{width:clamp(1152px,180%,2304px);max-height:none;cursor:zoom-out}
-.magnified img[src*="movil-"]{width:max(120%,500px);max-width:780px}
 
 /* Masthead and edition shortcuts */
 .mast{padding:20px 0}
