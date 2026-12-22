@@ -1,5 +1,10 @@
 # Home Intelligence site
 
+## 2026-12-21 — Replace the dark desktop summary
+
+- Used the supplied PNG unchanged for Patrimonio familiar in docs/assets/dark/resumen.png. Updated docs/index.html and docs/script.js for the different formats in each theme. Preserved the light and phone captures.
+- Local Chromium checked the preview, original link, native dimensions and all 17 gallery views per theme. Checked layout at 11 widths. Public byte comparison follows deployment. No changes to application calculations.
+
 ## 2026-12-21 — Explain what the account figures tell you
 
 - Reframed the opening of #recorrido and #cuentas in docs/index.html around spotting a spending trend, projecting its impact and distinguishing net worth from cash on hand. No AI or automatic advice claims.

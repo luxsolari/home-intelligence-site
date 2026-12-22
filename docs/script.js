@@ -92,9 +92,11 @@ function applyTheme(mode) {
   for (const logo of document.querySelectorAll('header img')) {
     logo.src = logo.src.replace(/-(dark|light)\.svg$/, '-' + mode + '.svg')
   }
-  for (const el of document.querySelectorAll('#recorrido img, #recorrido a[href$=".webp"]')) {
+  for (const el of document.querySelectorAll('#recorrido img, #recorrido .choices a, #recorrido a.zoom')) {
     const key = el.tagName === 'IMG' ? 'src' : 'href'
-    el[key] = el[key].replace(/assets\/(dark|light)\//, 'assets/' + mode + '/')
+    const summary = mode === 'dark' ? 'resumen.png' : 'resumen.webp'
+    el[key] = el[key].replace(/resumen\.(png|webp)$/, summary)
+      .replace(/assets\/(dark|light)\//, 'assets/' + mode + '/')
   }
   if (viewer.open) openSlide(current)
 }
